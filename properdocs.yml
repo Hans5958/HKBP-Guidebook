@@ -1,7 +1,7 @@
 site_name: 'HKBP Guidebook'
 site_description: 'Kumpulan teks yang berhubungan dengan HKBP.'
 site_author: Hans5958
-site_url: https://hans5958.id/HKBP-Guidebook
+site_url: https://hans5958.github.io/HKBP-Guidebook
 nav:
   - 'Halaman Utama': index.md
   - 'Sepuluh Perintah Allah':
